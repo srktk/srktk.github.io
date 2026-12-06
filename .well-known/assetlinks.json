@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "com.korkharcha.houseexpenses", "sha256_cert_fingerprints": ["6A:9B:B5:38:E5:D9:A6:69:BB:FD:70:6C:46:D1:D9:86:38:6D:09:BE:A1:72:0E:24:53:20:5D:61:6A:75:91:C4"] }
+}]
